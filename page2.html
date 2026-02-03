@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title></title>
+<link rel="stylesheet" href="style.css">
+<style>
+    @font-face {
+    font-family: "Love";
+    src: url(./Love.ttf);
+}
+    body.page2 {
+        background-color: #ffe6f0;
+        text-align: center;
+        font-family: "Love", sans-serif;
+        padding: 10px;
+    width: 100vw;      /* largeur de l'écran */
+    height: 10vh;     /* hauteur de l'écran */
+     /* empêche le scroll / agrandissement */
+    position: relative;
+
+
+    }
+</style>
+</head>
+<body class="page2">
+
+    <h1>Bienvenue Mon Amour!</h1>
+    <img src="https://gifdb.com/images/high/poking-chin-question-mark-thinking-meme-trn2cieyyuky1b18.webp" alt="Image" id="mainImage" style="max-width: 80%; height: auto; margin-bottom: 20px;">
+    <h2>Veux-tu être ma Valentine ?</h2>
+    <div class="button-container">
+
+      <button id="yesBtn" class ="left-button" onclick="clickYes()">Oui</button>
+      <button id="noBtn" onmouseover="moveButton()">Non</button>
+
+    </div>
+
+    <script>
+        
+        // Liste des textes et images pour le bouton Oui
+        const yesTexts =  ["T'es sure", "Toujours Oui", "Tu es géniale !"];
+        const yesImages =  [
+        "https://gifdb.com/images/high/are-you-sure-kyle-broflovski-south-park-1odmk8qxntqbzqr4.webp", 
+        "https://gifdb.com/images/high/cheerleader-animated-confetti-falling-down-2b4u1a2d7s5tdapy.webp",
+        "https://gifdb.com/images/high/mocha-and-milk-bears-cuddle-gif-otgxzdvkqx1pip82.webp"];
+
+        let clickCount = 0;
+
+        function clickYes() {
+            
+            const btn = document.getElementById("yesBtn");
+            const img = document.getElementById("mainImage");
+            if (clickCount < yesTexts.length && clickCount < yesImages.length) {
+            // Changer texte du bouton
+            btn.textContent = yesTexts[clickCount];
+
+            // Changer image
+            img.src = yesImages[clickCount];
+
+            clickCount++;
+
+        } else {
+                window.location.href = "page-yes.html";
+            }
+        }
+
+        function moveButton() {
+            const noBtn = document.getElementById("noBtn");
+
+            const x = Math.random() * (window.innerWidth - 100);
+            const y = Math.random() * (window.innerHeight - 50);
+
+            noBtn.style.left = x + "px";
+            noBtn.style.top = y + "px";
+        }
+
+        function yesAction() {
+        window.location.href = "page-yes.html";
+    }
+    </script>
+    
+
+</body>
+</html>

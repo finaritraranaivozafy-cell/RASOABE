@@ -1,0 +1,122 @@
+@font-face {
+    font-family: "Love";
+    src: url(./Love.ttf);
+}
+/* ===== Styles communs pour toutes les pages ===== */
+
+body {
+    
+    font-family: "Love", sans-serif;
+    text-align: center;
+    margin: 10px;
+    padding: 10px;
+    
+}
+
+h1 {
+    margin-top: 50px;
+    font-size: 2.5em;
+    
+}
+
+p {
+    font-size: 1.2em;
+    color: #a71313;
+}
+
+/* ===== Boutons ===== */
+button {
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1em;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 10px;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+
+/* ===== Bouton NON qui bouge ===== */
+#noBtn {
+    position: absolute;
+}
+/* ===== Couleurs spécifiques ===== */
+body.page1 {
+    background-color: #f0f8ff; /* bleu clair */
+}
+
+body.page2 {
+    background-color: #fff0f5; /* rose clair */
+}
+
+body.page3 {
+    background-color: #e0ffe0; /* vert clair */
+}
+
+/* Couleur boutons (optionnel, différent pour chaque page) */
+body.page1 button {
+    background-color: #1e90ff; /* bleu boutons */
+}
+
+body.page2 button {
+    background-color: #ff69b4; /* rose boutons */
+}
+
+body.page3 button {
+    background-color: #32cd32; /* vert boutons */
+}
+
+body.page1 button:hover,
+body.page2 button:hover,
+body.page3 button:hover {
+    filter: brightness(1.2); /* effet hover léger */
+}
+
+/* ===== Couleurs du texte selon la page ===== */
+body.page1 {
+    background-color: #f0f8ff; /* bleu clair */
+    color: #1e3a8a; /* bleu foncé texte */
+}
+
+body.page2 {
+    background-color: #fff0f5; /* rose clair */
+    color: #c71585; /* rose foncé texte */
+}
+
+body.page3 {
+    background-color: #e0ffe0; /* vert clair */
+    color: #006400; /* vert foncé texte */
+}
+
+/* H1 peut avoir couleur différente si tu veux */
+body.page1 h1 {
+    color: #ff0000; /* orange */
+}
+
+body.page2 h1 {
+    color: #c9ccd8; /* rose vif */
+}
+
+body.page3 h1 {
+    color: #228b22; /* vert foncé */
+}
+body {
+  margin: 0;
+  padding: 0;
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 20px;
+  }
+
+  button {
+    width: 90%;
+    font-size: 18px;
+  }
+}
